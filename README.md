@@ -26,7 +26,7 @@ Navigasi antar halaman menggunakan Tab Navigator dari `expo-router` (`app/(tabs)
 
 Seluruh data bersifat statis (hardcode), tersimpan di:
 - `data/courses.ts` — 7 mata kuliah semester ini (Big Data, IPPL, Kerja Praktek, Pembelajaran Mesin, Pemrograman Mobile, Pemrosesan Bahasa Alami, Switching Routing dan Jaringan Nirkabel).
-- `data/meetings.ts` — 55 pertemuan dari seluruh mata kuliah.
+- `data/meetings.ts` — 10 pertemuan dari seluruh mata kuliah.
 - `data/schedule.ts` — jadwal mingguan dikelompokkan per hari (Senin, Selasa, Rabu, Jumat).
 
 ## Catatan
